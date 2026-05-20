@@ -1,0 +1,25 @@
+{
+  "meals": ["Café", "Almoço", "Janta", "Lanche"],
+  "default_meal_index": 3,
+  "fixed_intervals": {
+    "Café": [100, 130, 200],
+    "Almoço": [100, 130, 250],
+    "Janta": [130, 250],
+    "Lanche": [100, 130, 200]
+  },
+  "fixed_values": {
+    "Café": [0, 4, 6, 8],
+    "Almoço": [0, 4, 6, 8],
+    "Janta": [0, 4, 6],
+    "Lanche": [0, 4, 6, 8]
+  },
+  "carb_ratios": {
+    "Café": 15,
+    "Almoço": 15,
+    "Janta": 30,
+    "Lanche": 15
+  },
+  "sensitivity_factor": 45.0,
+  "target_glucose": 130.0,
+  "history_file": "historico.csv"
+}
